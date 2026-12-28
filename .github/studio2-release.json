@@ -1,5 +1,5 @@
 {
-  "default_keyset": "test.demo-tutorials",
+  "default_keyset": "prod.demo-tutorials",
   "prebuild_cmd": ".github/release_version_prebuild.sh",
   "build_cmd": "./quickbuild.sh",
   "studio2": true,
@@ -8,8 +8,7 @@
     {
       "id": "kos-cts-flex-app",
       "filename": "target/kos-cts-flex-app-${KOS_STD_VERSION_REGEX}.kab",
-      "artifactstore": "kos-cdn",
-      "marketplace": 1
+      "artifactstore": "kos-cdn"
     }
   ]
 }
